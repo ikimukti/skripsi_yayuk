@@ -1,6 +1,7 @@
 ---
 name: Audit
 about: Temuan audit dengan bukti yang bisa dicek ulang
+labels: audit
 title: "[Audit Pak Dhe] "
 ---
 

@@ -19,3 +19,4 @@ menunggu keputusan pemilik (issue #3). Usulan tetap boleh lewat issue.
 - Pemeriksaan yang terbukti saat ini: `python3 scripts/check-repo.py`.
 - Jangan commit data responden/pribadi, dokumen kampus internal, atau
   berkas biner besar tanpa kesepakatan struktur (issue #8).
+- Interaksi mengikuti `CODE_OF_CONDUCT.md`.

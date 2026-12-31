@@ -38,3 +38,18 @@ Thumbs.db
 *.log
 .cache/
 __pycache__/
+
+# Data responden, database lokal, arsip & tangkapan jaringan
+*.db
+*.sqlite
+*.sqlite3
+.envrc
+*.ppk
+*.kdbx
+*.csv
+*.tsv
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.har

@@ -10,7 +10,8 @@ di sini; keputusan lanjut/arsip/privat ada di
 ## Isi repo
 
 - `LICENSE` — MIT (lihat bagian Lisensi).
-- `AGENTS.md`, `CONTRIBUTING.md`, `SECURITY.md` — tata kelola dan batas data.
+- `AGENTS.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md` —
+  tata kelola, aturan perilaku, dan batas data.
 - `.github/ISSUE_TEMPLATE/` — template laporan bug, usulan fitur, dan audit.
 - `scripts/check-repo.py` — pemeriksa kelengkapan repo (bukan build/test
   aplikasi, karena belum ada aplikasi).
