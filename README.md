@@ -35,3 +35,5 @@ internal, secret/token, atau dump database ke repo publik ini. Lihat
 ## Lisensi
 
 MIT, Copyright (c) 2023 ikimukti. Lihat [LICENSE](LICENSE).
+
+Struktur dokumen yang disiapkan: lihat [docs/STRUKTUR.md](docs/STRUKTUR.md).
