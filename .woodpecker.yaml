@@ -1,4 +1,9 @@
 # CI placeholder: memeriksa kelengkapan repo (scripts/check-repo.py).
+# Webhook Woodpecker ci.dijoki.in hanya event push+pull_request
+# (dipangkas gelombang 2, issue #17); pipeline terbukti hijau di HEAD
+# sebelum commit ini (issue #6). Status check tidak diwajibkan
+# selama repo placeholder pemilik tunggal; wajibkan saat kode pertama
+# atau kolaborator masuk.
 # Ini BUKAN build/test aplikasi -- belum ada kode aplikasi di repo ini.
 when:
   - event: [push, pull_request]
